@@ -2,7 +2,7 @@
 
 Software engineer in Nairobi. I mostly build infrastructure tools in Go and write notes at [hersi.dev](https://hersi.dev).
 
-Main project right now is **[NextDeploy](https://github.com/aynaash/NextDeploy)** ([docs](https://nextdeploy.org) · [overview](https://hersi.dev/nextdeploy)) — a self-hosted deployment engine for Next.js written in Go. It ships Next.js 14–16 apps to your own Linux VPS (Caddy, Coraza WAF, systemd), AWS Lambda, or Cloudflare Workers without a platform in the middle.
+Main project right now is **[NextDeploy](https://github.com/aynaash/NextDeploy)** ([docs](https://nextdeploy.org) · [overview](https://hersi.dev/nextdeploy)) : a self-hosted deployment engine for Next.js written in Go. It ships Next.js 14–16 apps to your own Linux VPS (Caddy, Coraza WAF, systemd), AWS Lambda, or Cloudflare Workers without a platform in the middle.
 
 ```sh
 curl -sSf https://nextdeploy.org/install.sh | sh
