@@ -1,21 +1,26 @@
-### Yussuf Hersi
+<a href="https://hersi.dev"><img src="./banner.png" alt="Yussuf Hersi. How software really works, in production and in business." width="100%"></a>
 
-Software engineer in Nairobi. I mostly build infrastructure tools in Go and write notes at [hersi.dev](https://hersi.dev).
+Software engineer in Nairobi. I build infrastructure tools in Go, and I explain how software really works, in production and in business.
 
-Main project right now is **[NextDeploy](https://github.com/aynaash/NextDeploy)** ([docs](https://nextdeploy.org) · [overview](https://hersi.dev/nextdeploy)) : a self-hosted deployment engine for Next.js written in Go. It ships Next.js 14–16 apps to your own Linux VPS (Caddy, Coraza WAF, systemd), AWS Lambda, or Cloudflare Workers without a platform in the middle.
+### NextDeploy
+
+**[NextDeploy](https://github.com/aynaash/NextDeploy)** deploys Next.js to a server you own, to AWS Lambda or to Cloudflare Workers. It's open source, written in Go, and listed in [Awesome Go](https://github.com/avelino/awesome-go).
 
 ```sh
 curl -sSf https://nextdeploy.org/install.sh | sh
 ```
 
-Other things I maintain:
+[Read the docs](https://nextdeploy.org/docs) · [Start from the template](https://github.com/aynaash/nextdeploy-vps-template)
 
-- [handoff](https://github.com/aynaash/handoff) — session continuity and trace UI for AI coding agents
-- [wasiliano](https://github.com/aynaash/wasiliano) — SMTP-first email library for Bun and Next.js with Notion as a CMS
-- [ramreaper](https://github.com/aynaash/ramreaper) — stdlib-only Linux Go daemon that reaps runaway memory processes
-- [nextdeploy-vps-template](https://github.com/aynaash/nextdeploy-vps-template) — Next.js + Better Auth + Neon starter for one-command VPS deploys
-- [golangcodes](https://github.com/Golangcodes/golangcodes) — open-source guides and tools for learning Go
+### Also building
 
-Writing at [hersi.dev/blog](https://hersi.dev/blog) · [hersi.dev/about](https://hersi.dev/about)
+- **[golangcodes](https://github.com/Golangcodes/golangcodes)**: learn Go in your browser, with lessons and a code editor. Free and open source.
+- **[handoff](https://github.com/aynaash/handoff)**: keeps the reason your coding agents changed the code, next to the code. Go.
+- **[ramreaper](https://github.com/aynaash/ramreaper)**: stops processes that eat your memory on Linux. Go, standard library only.
+- **[wasiliano](https://github.com/aynaash/wasiliano)**: sends email over SMTP from Bun and Next.js, with Notion as the editor. TypeScript.
 
-[hersi.dev](https://hersi.dev) · [X](https://x.com/hersiyussuf) · [LinkedIn](https://www.linkedin.com/in/yussuf-sheikh-36743826a/) · [YouTube](https://youtube.com/@hersiyussuf) · [yussuf@hersi.dev](mailto:yussuf@hersi.dev)
+### Learn with me
+
+I make videos that explain one thing at a time, with every term explained.
+
+[YouTube](https://youtube.com/@hersiyussuf) · [Blog](https://hersi.dev/blog) · [LinkedIn](https://www.linkedin.com/in/yussuf-sheikh-36743826a/) · [X](https://x.com/hersiyussuf) · [Instagram](https://instagram.com/hersi.dev) · [hi@hersi.dev](mailto:hi@hersi.dev)
